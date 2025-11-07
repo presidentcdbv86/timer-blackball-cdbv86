@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timer BlackBall CDBV86</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <img src="Logo comité.png" alt="Logo CDBV86" class="logo">
+    <h1>Timer BlackBall CDBV86</h1>
+  </div>
+
+  <div class="timer-container">
+    <h2 id="timer">45</h2>
+    <div class="buttons">
+      <button id="startBtn">Démarrer</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Réinitialiser</button>
+    </div>
+
+    <div class="extensions">
+      <div class="extension">
+        <button id="extP1Btn">Extension Joueur 1</button>
+        <p id="extP1Text" class="ext-text"></p>
+      </div>
+      <div class="extension">
+        <button id="extP2Btn">Extension Joueur 2</button>
+        <p id="extP2Text" class="ext-text"></p>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bipSound" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
